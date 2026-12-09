@@ -17,11 +17,11 @@ $(document).ready(function(){
 	});
 
 //click event
+	//click event
 	$(".list").click(function(){
-    $(this).addClass("ch_bg").siblings().removeClass("ch_bg");
-    getcon('js/list.json', $(this).data("file"));
-		var _index = $(this).index();
-		$(".content").stop(true, true).hide().eq(_index).fadeIn(600); 
+		$(this).addClass("ch_bg").siblings().removeClass("ch_bg");
+		getcon('js/list.json', $(this).data("file"));
+		$(".content").stop(true, true).hide().fadeIn(600);
 	});
 
 //JSON
