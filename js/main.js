@@ -1,7 +1,7 @@
 // =========================================
 // 設定區（只需要改這裡）
 // =========================================
-const API_URL = 'https://script.google.com/macros/s/AKfycbywZBT9thPLNvO6D-w2AmQY1YpI7eyu9n9cFQytVH9teGiHtKcyNNfLsmJnvwTf2VRclw/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbzUpgVeJvMFeIEWkPw0n_1m4N5_Pd09dx3sVMotylCBToNStVrz-0xpA6Ja3Hg23lKE/exec';
 
 
 // =========================================
